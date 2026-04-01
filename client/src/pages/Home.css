@@ -1,0 +1,39 @@
+.dashboard {
+  padding: 20px;
+}
+
+.upload-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.upload-card button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.result-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.skill-tag {
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 20px;
+}
+
+.role {
+  margin-top: 15px;
+  font-size: 18px;
+}
